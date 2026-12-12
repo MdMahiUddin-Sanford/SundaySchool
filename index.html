@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MCCSD - Sunday School">
+<title>MCCSD - Sunday School</title>
+<style>
+  :root{--navy:#1d3557;--blue:#2a6fdb;--red:#c62828;--bg:#f4f7fb;--text:#1f2937;--muted:#5b6575}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;font-size:17px}
+  header{background:var(--navy);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px}
+  header h1{font-size:1.15rem;margin:0;font-weight:700}
+  header span{display:block;font-weight:400;font-size:.9rem;opacity:.9}
+  main{max-width:760px;margin:0 auto;padding:16px}
+  h2{color:var(--navy);font-size:1.3rem;margin:.4em 0 .6em}
+  .list{display:grid;gap:14px}
+  .item{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.07);padding:16px;text-decoration:none;color:inherit;border:2px solid transparent}
+  .item:hover,.item:focus{border-color:var(--blue);outline:none}
+  .item svg{flex:0 0 56px}
+  .item h3{margin:0 0 2px;color:var(--navy);font-size:1.08rem}
+  .item p{margin:0;font-size:.92rem;color:var(--muted)}
+  .go{margin-left:auto;font-size:1.6rem;color:var(--blue);font-weight:700}
+  .small{font-size:.8rem;color:var(--muted);text-align:center;margin-top:28px}
+</style>
+</head>
+<body>
+<header>
+  <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3z"/><path fill="#1d3557" d="M10.5 15.5 7 12l1.4-1.4 2.1 2.1 5.1-5.1L17 9l-6.5 6.5z"/></svg>
+  <h1>MCCSD - Sunday School</h1>
+</header>
+<main>
+  <h2>Resources</h2>
+  <div class="list">
+    <a class="item" href="safety-training.html">
+      <svg viewBox="0 0 56 56" width="56" height="56" aria-hidden="true"><rect width="56" height="56" rx="12" fill="#1d3557"/><path d="M28 9 13 15v11c0 10 6.5 18 15 21 8.5-3 15-11 15-21V15z" fill="#fff"/><path d="M22 28l5 5 9-10" stroke="#2e7d32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h3>Armed Intruder Safety Training</h3>
+        <p>For teachers &amp; volunteers &middot; 9 short lessons &middot; 10-question quiz &middot; certificate</p>
+      </div>
+      <span class="go" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </div>
+  <p class="small">&copy; <span id="yr">2026</span> MCCSD - Sunday School</p>
+  <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</main>
+</body>
+</html>
